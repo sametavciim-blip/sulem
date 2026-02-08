@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Şulem</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: #0f0f0f;
+  color: #fff;
+  text-align: center;
+}
+#lock {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+input {
+  padding: 12px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: none;
+  text-align: center;
+}
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #ffffff;
+}
+#content {
+  display: none;
+  padding: 20px;
+}
+h1 {
+  font-weight: normal;
+  margin-top: 30px;
+}
+.slider img {
+  width: 90%;
+  max-width: 400px;
+  border-radius: 20px;
+  margin: 20px 0;
+}
+p {
+  line-height: 1.8;
+  font-size: 18px;
+  margin: 20px;
+}
+.signature {
+  margin-top: 40px;
+  font-style: italic;
+}
+</style>
+</head>
+
+<body>
+
+<div id="lock">
+  <h2>Bu sayfa sana özel</h2>
+  <input type="password" id="pass" placeholder="Şifre">
+  <button onclick="unlock()">Giriş</button>
+</div>
+
+<div id="content">
+  <audio autoplay loop>
+    <source src="yalin-benimki.mp3" type="audio/mpeg">
+  </audio>
+
+  <h1>Kalbimin en sakin yerine (Şulem)</h1>
+
+  <div class="slider">
+    <img src="foto1.jpg">
+    <img src="foto2.jpg">
+    <img src="foto3.jpg">
+    <img src="foto4.jpg">
+    <img src="foto5.jpg">
+  </div>
+
+  <p>
+    Gülüşünle sakinleşen bir kalbim var.<br>
+    Gözlerine baktığımda dünya duruyor gibi.<br><br>
+
+    Yan yana olmanın sesi yok ama<br>
+    içi çok dolu.<br><br>
+
+    Bazı sevgiler anlatılmaz,<br>
+    sadece hissedilir.
+  </p>
+
+  <div class="signature">Her daim sen olsun</div>
+</div>
+
+<script>
+function unlock() {
+  if (document.getElementById("pass").value === "121204") {
+    document.getElementById("lock").style.display = "none";
+    document.getElementById("content").style.display = "block";
+  } else {
+    alert("Şifre yanlış");
+  }
+}
+</script>
+
+</body>
+</html>
